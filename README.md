@@ -313,3 +313,8 @@ never gives material to chase a positional bonus.
 - Best case visits about `2 * b^(d/2)` nodes instead of `b^d`.
 - On the 6502, `alpha`/`beta` are 16-bit; mate scores are offset by the ply so
   a faster mate is preferred over a slower one.
+
+## Credits
+
+- **Piece graphics**: the chess piece glyphs (24×24, Don's Gambit layout) are
+  taken from the game **Don's Gambit**.
