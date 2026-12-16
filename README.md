@@ -5,6 +5,12 @@ optional 6502 assembly move generator. The engine (search, evaluation, move
 generation) is shared between targets; this repository contains only the C64
 build.
 
+## Screenshots
+
+| Menu | Hi-res game | Multicolor game / AI vs AI |
+|---|---|---|
+| ![Main menu](snap1.1menu.png) | ![Hi-res game](snap1.1hires.png) | ![Multicolor game](snap1.1multi.png) |
+
 ## Features
 
 - 3×3-character board (24×24) with custom-drawn pieces in a relocated charset.
